@@ -1,0 +1,19 @@
+name = "trip-planner"
+compatibility_date = "2024-03-12"
+
+[pages_build_output_dir]
+directory = "dist"
+
+[d1_databases]
+[[d1_databases]]
+binding = "DB"
+database_name = "trip-planner-db"
+database_id = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" # Placeholder
+
+[r2_buckets]
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "trip-planner-photos"
+
+[ai]
+binding = "AI"
